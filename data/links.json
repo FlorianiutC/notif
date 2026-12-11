@@ -1,7 +1,7 @@
 {
   "version": 1,
   "products": {},
-  "last_run": "2026-12-10T22:44:42.872821+00:00",
+  "last_run": "2026-12-11T23:30:29.302426+00:00",
   "sites": {
     "king-jouet": {
       "pages_read": 0,
@@ -44,8 +44,8 @@
       "unreadable": 1
     },
     "amazon": {
-      "pages_read": 1,
-      "unreadable": 0
+      "pages_read": 0,
+      "unreadable": 1
     },
     "fnac": {
       "pages_read": 0,
